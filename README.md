@@ -24,16 +24,12 @@ that is created for personal learning and hands-on practice with core Java conce
 **How to Run**
 1. Clone the repository:bash
 git clone https://github.com/hauutan/BookSystem.git
-Use code with caution.
 2. Navigate to the source folder:bash
 cd BookSystem/BookMain
-Use code with caution.
 3. Compile the Java files:bash
 javac *.java
-Use code with caution.
 4. Run the main program:bash
 java BookMain
-Use code with caution.
 
 Learning Objectives
 
