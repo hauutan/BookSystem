@@ -107,7 +107,7 @@ public class BookMain {
                         //.size() to get the array size and .get(i) to access each element
                         for (int i = 0; i < books.size(); i++) {
                             Book b = books.get(i);
-                            if (b.getId().equals(searchID)) {               // similar to if (b.getId() == searchID)
+                            if (b.getId().equals(searchID)) {               // similar to if (a == b)
 
                                 System.out.print("Enter new quantity\t : ");
                                 int newQty = sc.nextInt();
